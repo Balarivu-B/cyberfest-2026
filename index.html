@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CyberFest 2026 - The ultimate cyberpunk neon-themed music, gaming, and tech festival. Experience the future of electronic beats, digital art, and esports.">
+  <meta name="keywords" content="CyberFest, Cyberpunk Event, Music Festival, Gaming Expo, EDM Concert, Neon Theme, Glassmorphic UI">
+  <title>CyberFest 2026 | Experience the Neon Future</title>
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- AOS (Animate on Scroll) CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Floating Tech Circles (Background Ambient Lights) -->
+  <div class="floating-circle circle-1"></div>
+  <div class="floating-circle circle-2"></div>
+  <div class="floating-circle circle-3"></div>
+
+  <!-- ==========================================
+       1. FUTURISTIC NAVBAR
+       ========================================== -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo" id="nav-logo">
+        <i class="fa-solid fa-microchip"></i> CYBER<span>FEST</span>
+      </a>
+      
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#events" class="nav-link">Events</a></li>
+          <li><a href="#artists" class="nav-link">Artists</a></li>
+          <li><a href="#tickets" class="nav-link">Tickets</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      
+      <div class="menu-toggle" id="mobile-menu-btn" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       2. HERO SECTION
+       ========================================== -->
+  <section id="home" class="hero">
+    <div class="hero-background-img"></div>
+    <div id="particles-js"></div>
+    
+    <div class="hero-content">
+      <div class="hero-tagline" data-aos="fade-down" data-aos-delay="200">INITIATING GRID CONNECTIVITY...</div>
+      <h1 class="hero-title" data-aos="zoom-in" data-aos-delay="400">
+        EXPERIENCE <span>CYBERFEST 2026</span>
+      </h1>
+      <div class="hero-typed" data-aos="fade-up" data-aos-delay="600">
+        <span class="hero-typed-target"></span>
+      </div>
+      <div class="hero-cta" data-aos="fade-up" data-aos-delay="800">
+        <a href="#tickets" class="btn-neon btn-pink glitch-text" id="hero-cta-tickets">
+          <i class="fa-solid fa-ticket"></i> Buy Passes
+        </a>
+        <a href="#events" class="btn-neon btn-cyan" id="hero-cta-explore">
+          Explore Events <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+    
+    <a href="#events" class="hero-scroll-btn" id="hero-scroll-arrow" aria-label="Scroll Down">
+      <i class="fa-solid fa-angles-down"></i>
+    </a>
+  </section>
+
+  <!-- ==========================================
+       3. UPCOMING EVENTS SECTION
+       ========================================== -->
+  <section id="events" class="section-padding container">
+    <h2 data-aos="fade-up">Upcoming <span>Events</span></h2>
+    
+    <div class="events-grid">
+      <!-- Event Card 1: EDM Night -->
+      <div class="event-card glass-panel cyber-corners card-purple tilt-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="event-img" style="background-image: url('assets/images/event_edm.png');"></div>
+        <div class="event-overlay"></div>
+        <div class="event-info">
+          <div class="event-date">Oct 31, 2026</div>
+          <h3 class="event-title">EDM Synth Night</h3>
+          <div class="event-details-meta">
+            <span><i class="fa-solid fa-location-dot"></i> Main Stage (Pulse)</span>
+            <span><i class="fa-solid fa-clock"></i> 20:00 - 04:00</span>
+          </div>
+          <div class="event-price">$45.00</div>
+          <a href="#tickets" class="btn-neon btn-purple">Book Ticket</a>
+        </div>
+      </div>
+
+      <!-- Event Card 2: Gaming Expo -->
+      <div class="event-card glass-panel cyber-corners card-cyan tilt-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="event-img" style="background-image: url('assets/images/event_esports.png');"></div>
+        <div class="event-overlay"></div>
+        <div class="event-info">
+          <div class="event-date">Nov 01, 2026</div>
+          <h3 class="event-title">Futuristic Gaming Expo</h3>
+          <div class="event-details-meta">
+            <span><i class="fa-solid fa-location-dot"></i> Nexus Arena</span>
+            <span><i class="fa-solid fa-clock"></i> 10:00 - 18:00</span>
+          </div>
+          <div class="event-price">$30.00</div>
+          <a href="#tickets" class="btn-neon btn-cyan">Book Ticket</a>
+        </div>
+      </div>
+
+      <!-- Event Card 3: Tech Carnival -->
+      <div class="event-card glass-panel cyber-corners card-purple tilt-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="event-img" style="background-image: url('assets/images/event_tech.png');"></div>
+        <div class="event-overlay"></div>
+        <div class="event-info">
+          <div class="event-date">Nov 02, 2026</div>
+          <h3 class="event-title">Cybernetic Tech Carnival</h3>
+          <div class="event-details-meta">
+            <span><i class="fa-solid fa-location-dot"></i> Omni Plaza</span>
+            <span><i class="fa-solid fa-clock"></i> 12:00 - 22:00</span>
+          </div>
+          <div class="event-price">$35.00</div>
+          <a href="#tickets" class="btn-neon btn-purple">Book Ticket</a>
+        </div>
+      </div>
+
+      <!-- Event Card 4: Fashion Night -->
+      <div class="event-card glass-panel cyber-corners card-pink tilt-card" data-aos="fade-up" data-aos-delay="400">
+        <div class="event-img" style="background-image: url('assets/images/event_fashion.png');"></div>
+        <div class="event-overlay"></div>
+        <div class="event-info">
+          <div class="event-date">Nov 03, 2026</div>
+          <h3 class="event-title">Cyber Punk Fashion</h3>
+          <div class="event-details-meta">
+            <span><i class="fa-solid fa-location-dot"></i> Neon Runway</span>
+            <span><i class="fa-solid fa-clock"></i> 19:00 - 23:00</span>
+          </div>
+          <div class="event-price">$50.00</div>
+          <a href="#tickets" class="btn-neon btn-pink">Book Ticket</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       4. LIVE COUNTDOWN TIMER
+       ========================================== -->
+  <section class="section-padding countdown-section">
+    <div class="countdown-wrapper container">
+      <h3 class="countdown-heading" data-aos="fade-up">CONNECTING TO THE GRID IN</h3>
+      
+      <div class="countdown-container" data-aos="zoom-in">
+        <!-- Days -->
+        <div class="countdown-item">
+          <span class="countdown-number" id="days">00</span>
+          <span class="countdown-label">Days</span>
+        </div>
+        <!-- Hours -->
+        <div class="countdown-item">
+          <span class="countdown-number" id="hours">00</span>
+          <span class="countdown-label">Hours</span>
+        </div>
+        <!-- Minutes -->
+        <div class="countdown-item">
+          <span class="countdown-number" id="minutes">00</span>
+          <span class="countdown-label">Minutes</span>
+        </div>
+        <!-- Seconds -->
+        <div class="countdown-item">
+          <span class="countdown-number" id="seconds">00</span>
+          <span class="countdown-label">Seconds</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       5. ARTIST SHOWCASE SECTION
+       ========================================== -->
+  <section id="artists" class="section-padding container">
+    <h2 data-aos="fade-up">Artist <span>Lineup</span></h2>
+    
+    <div class="artists-grid">
+      <!-- Artist 1 -->
+      <div class="artist-card glass-panel" data-aos="fade-up" data-aos-delay="100">
+        <div class="artist-photo" style="background-image: url('assets/images/artist_nova.png');"></div>
+        <div class="artist-overlay">
+          <div class="artist-details">
+            <span class="artist-role">Synth DJ / Producer</span>
+            <h3 class="artist-name">DJ Nova</h3>
+            <p class="artist-desc">Pioneering cyber-beats with atmospheric synths and heavy industrial bass lines. Resident of Tokyo Cyber District.</p>
+            <div class="artist-socials">
+              <a href="#" class="artist-social-link" aria-label="Spotify"><i class="fa-brands fa-spotify"></i></a>
+              <a href="#" class="artist-social-link" aria-label="SoundCloud"><i class="fa-brands fa-soundcloud"></i></a>
+              <a href="#" class="artist-social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Artist 2 -->
+      <div class="artist-card glass-panel" data-aos="fade-up" data-aos-delay="200">
+        <div class="artist-photo" style="background-image: url('assets/images/artist_wave.png');"></div>
+        <div class="artist-overlay">
+          <div class="artist-details">
+            <span class="artist-role">Synthwave Specialist</span>
+            <h3 class="artist-name">CyberWave</h3>
+            <p class="artist-desc">Retro-futuristic beats that bring the neon grid of 1980s imagination directly into the digital present.</p>
+            <div class="artist-socials">
+              <a href="#" class="artist-social-link" aria-label="Spotify"><i class="fa-brands fa-spotify"></i></a>
+              <a href="#" class="artist-social-link" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+              <a href="#" class="artist-social-link" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Artist 3 -->
+      <div class="artist-card glass-panel" data-aos="fade-up" data-aos-delay="300">
+        <div class="artist-photo" style="background-image: url('assets/images/artist_pulse.png');"></div>
+        <div class="artist-overlay">
+          <div class="artist-details">
+            <span class="artist-role">Hologram Visuals</span>
+            <h3 class="artist-name">Neon Pulse</h3>
+            <p class="artist-desc">Merging live code visual projects with high-density laser designs. Sculpting reality via optical projections.</p>
+            <div class="artist-socials">
+              <a href="#" class="artist-social-link" aria-label="Vimeo"><i class="fa-brands fa-vimeo-v"></i></a>
+              <a href="#" class="artist-social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" class="artist-social-link" aria-label="ArtStation"><i class="fa-brands fa-artstation"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       6. TICKET PRICING SECTION
+       ========================================== -->
+  <section id="tickets" class="section-padding container">
+    <h2 data-aos="fade-up">Pass <span>Registry</span></h2>
+    
+    <div class="pricing-grid">
+      <!-- Pass 1 -->
+      <div class="pricing-card glass-panel basic cyber-corners tilt-card" data-aos="fade-up" data-aos-delay="100">
+        <div>
+          <span class="ticket-type">Grid Entry</span>
+          <div class="ticket-price">$35<span>/ Day</span></div>
+          <ul class="ticket-benefits">
+            <li><i class="fa-solid fa-circle-check"></i> Single day entry pass</li>
+            <li><i class="fa-solid fa-circle-check"></i> Standard access to Main Stage</li>
+            <li><i class="fa-solid fa-circle-check"></i> Holographic wristband</li>
+            <li><i class="fa-solid fa-circle-xmark" style="color:#ef4444;"></i> VIP Nexus Lounge Access</li>
+            <li><i class="fa-solid fa-circle-xmark" style="color:#ef4444;"></i> Exclusive cyber-nft drops</li>
+          </ul>
+        </div>
+        <a href="#contact" class="btn-neon btn-cyan">Register Pass</a>
+      </div>
+
+      <!-- Pass 2 (VIP Featured) -->
+      <div class="pricing-card glass-panel featured cyber-corners tilt-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="featured-badge">Dominant</div>
+        <div>
+          <span class="ticket-type">Mega VIP Pass</span>
+          <div class="ticket-price">$120<span>/ Full</span></div>
+          <ul class="ticket-benefits">
+            <li><i class="fa-solid fa-circle-check"></i> 4-Day full access pass</li>
+            <li><i class="fa-solid fa-circle-check"></i> Front row stage access</li>
+            <li><i class="fa-solid fa-circle-check"></i> VIP lounge & cyber-bar access</li>
+            <li><i class="fa-solid fa-circle-check"></i> Merch packet discount (30%)</li>
+            <li><i class="fa-solid fa-circle-xmark" style="color:#ef4444;"></i> Behind the decks meet & greet</li>
+          </ul>
+        </div>
+        <a href="#contact" class="btn-neon btn-pink">Register Pass</a>
+      </div>
+
+      <!-- Pass 3 -->
+      <div class="pricing-card glass-panel ultra cyber-corners tilt-card" data-aos="fade-up" data-aos-delay="300">
+        <div>
+          <span class="ticket-type">Ultra Premium</span>
+          <div class="ticket-price">$350<span>/ Full</span></div>
+          <ul class="ticket-benefits">
+            <li><i class="fa-solid fa-circle-check"></i> All VIP privileges included</li>
+            <li><i class="fa-solid fa-circle-check"></i> Backstage access & DJ meetup</li>
+            <li><i class="fa-solid fa-circle-check"></i> Free charging deck & cyber gear</li>
+            <li><i class="fa-solid fa-circle-check"></i> Limited Edition NFT collectible</li>
+            <li><i class="fa-solid fa-circle-check"></i> Luxury private grid pod</li>
+          </ul>
+        </div>
+        <a href="#contact" class="btn-neon btn-purple">Register Pass</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       7. GALLERY SECTION
+       ========================================== -->
+  <section id="gallery" class="section-padding container">
+    <h2 data-aos="fade-up">Visual <span>Telemetry</span></h2>
+    
+    <div class="gallery-grid" data-aos="zoom-in-up">
+      <!-- Gallery slots using high-fidelity visuals and curated Unsplash links -->
+      <div class="gallery-item tall">
+        <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=800" alt="Neon Lasers Stage">
+        <div class="gallery-overlay">
+          <i class="fa-solid fa-eye gallery-icon"></i>
+        </div>
+      </div>
+      <div class="gallery-item wide">
+        <img src="https://images.unsplash.com/photo-1578894381163-e72c17f2d45f?q=80&w=800" alt="Cyberpunk City Street">
+        <div class="gallery-overlay">
+          <i class="fa-solid fa-eye gallery-icon"></i>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=800" alt="Gaming Esports Setup">
+        <div class="gallery-overlay">
+          <i class="fa-solid fa-eye gallery-icon"></i>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=800" alt="EDM Rave Crowd">
+        <div class="gallery-overlay">
+          <i class="fa-solid fa-eye gallery-icon"></i>
+        </div>
+      </div>
+      <div class="gallery-item wide">
+        <img src="assets/images/hero_bg.png" alt="Festival Main Stage">
+        <div class="gallery-overlay">
+          <i class="fa-solid fa-eye gallery-icon"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       8. STATS SECTION
+       ========================================== -->
+  <section class="section-padding stats-section">
+    <div class="stats-grid container">
+      <!-- Stat 1 -->
+      <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+        <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+        <div class="stat-number" data-target="50000" data-suffix="+">0</div>
+        <div class="stat-label">Grid Visitors</div>
+      </div>
+      <!-- Stat 2 -->
+      <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+        <div class="stat-icon"><i class="fa-solid fa-calendar-days"></i></div>
+        <div class="stat-number" data-target="120" data-suffix="+">0</div>
+        <div class="stat-label">Live Events</div>
+      </div>
+      <!-- Stat 3 -->
+      <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+        <div class="stat-icon"><i class="fa-solid fa-earth-americas"></i></div>
+        <div class="stat-number" data-target="15" data-suffix="+">0</div>
+        <div class="stat-label">Nations Connected</div>
+      </div>
+      <!-- Stat 4 -->
+      <div class="stat-item" data-aos="fade-up" data-aos-delay="400">
+        <div class="stat-icon"><i class="fa-solid fa-headphones"></i></div>
+        <div class="stat-number" data-target="40" data-suffix="+">0</div>
+        <div class="stat-label">Performers</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       9. CONTACT SECTION
+       ========================================== -->
+  <section id="contact" class="section-padding container">
+    <h2 data-aos="fade-up">Transmit <span>Signals</span></h2>
+    
+    <div class="contact-grid">
+      <!-- Contact Info -->
+      <div class="contact-info" data-aos="fade-right">
+        <div class="contact-card glass-panel cyber-corners">
+          <div class="contact-method">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div class="contact-details">
+              <h4>Grid Node Email</h4>
+              <p>support@cyberfest2026.net</p>
+            </div>
+          </div>
+          
+          <div class="contact-method">
+            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+            <div class="contact-details">
+              <h4>Com-Channel</h4>
+              <p>+880-991-CYBER (29237)</p>
+            </div>
+          </div>
+          
+          <div class="contact-method">
+            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="contact-details">
+              <h4>Physical Grid Location</h4>
+              <p>Cyber District 7, Neon Sector B, Tokyo</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Glowing Holographic Cyber Map -->
+        <div class="map-container">
+          <div class="map-placeholder">
+            <div class="map-glow-dot"></div>
+            <div class="map-glow-label">FESTIVAL NODE ACTIVE</div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Contact Form -->
+      <form class="contact-form glass-panel cyber-corners" id="contactForm" data-aos="fade-left">
+        <div id="form-status" class="form-alert"></div>
+        
+        <div class="form-group">
+          <input type="text" id="form-name" class="form-input" placeholder=" " required>
+          <label for="form-name" class="form-label">IDENTITY / NAME</label>
+        </div>
+        
+        <div class="form-group">
+          <input type="email" id="form-email" class="form-input" placeholder=" " required>
+          <label for="form-email" class="form-label">NET-ADDRESS / EMAIL</label>
+        </div>
+        
+        <div class="form-group">
+          <textarea id="form-message" class="form-input" placeholder=" " required></textarea>
+          <label for="form-message" class="form-label">TRANSMISSION SIGNAL / MESSAGE</label>
+        </div>
+        
+        <button type="submit" class="btn-neon btn-purple submit-btn" id="form-submit-btn">
+          SEND PACKETS <i class="fa-solid fa-paper-plane"></i>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       10. FUTURISTIC FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="footer-grid container">
+      <div class="footer-brand">
+        <h3><i class="fa-solid fa-microchip" style="color:var(--neon-purple);"></i> CYBER<span>FEST</span></h3>
+        <p>A high-frequency EDM, gaming, and technology convergence taking place in the virtual heart of neon Tokyo. Connect with your grid coordinates today.</p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social-icon" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+          <a href="#" class="footer-social-icon" aria-label="Twitch"><i class="fa-brands fa-twitch"></i></a>
+          <a href="#" class="footer-social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="footer-social-icon" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#artists">Artists</a></li>
+          <li><a href="#tickets">Passes</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Tech Protocol</h4>
+        <ul>
+          <li><a href="#">Security Terms</a></li>
+          <li><a href="#">Privacy Core</a></li>
+          <li><a href="#">NFT Contract</a></li>
+          <li><a href="#">Network Status</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 CYBERFEST Network protocols. All telemetry rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       11. FLOATING CYBER-MUSIC PLAYER
+       ========================================== -->
+  <div class="music-player-widget glass-panel minimized" id="music-player">
+    <!-- Play button shown when minimized -->
+    <div class="player-min-btn" id="player-min-toggler" title="Open Music Player">
+      <i class="fas fa-headphones"></i>
+    </div>
+    
+    <!-- Full music player content -->
+    <div class="player-full-content">
+      <div class="player-header">
+        <span class="player-title"><i class="fas fa-wave-square"></i> Cyber Radio</span>
+        <button class="player-toggle-btn" id="minimize-btn" title="Minimize player">
+          <i class="fas fa-minus"></i>
+        </button>
+      </div>
+      <div class="player-body">
+        <div class="player-disc" id="player-disc">
+          <i class="fas fa-compact-disc"></i>
+        </div>
+        <div class="player-info">
+          <div class="track-name" id="track-title">Neo Horizon (Intro)</div>
+          <div class="track-artist" id="track-artist">Cyberwave Synth</div>
+          <div class="player-controls">
+            <button class="player-ctrl-btn" id="prev-btn" title="Previous Track"><i class="fas fa-backward"></i></button>
+            <button class="player-ctrl-btn play-pause" id="play-pause-btn" title="Play/Pause"><i class="fas fa-play"></i></button>
+            <button class="player-ctrl-btn" id="next-btn" title="Next Track"><i class="fas fa-forward"></i></button>
+            <div class="player-visualizer">
+              <span class="eq-bar"></span>
+              <span class="eq-bar"></span>
+              <span class="eq-bar"></span>
+              <span class="eq-bar"></span>
+              <span class="eq-bar"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       JAVASCRIPT CDN SCRIPTS
+       ========================================== -->
+  <!-- Particles.js -->
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <!-- Typed.js -->
+  <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+  <!-- AOS (Animate on Scroll) -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- Vanilla Tilt (3D Cards) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+  <!-- GSAP Core & ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <!-- Custom Logic Script -->
+  <script src="script.js"></script>
+</body>
+</html>
